@@ -1,24 +1,112 @@
-# 💫 About Me:
-Hi there 👋 I'm Vikram<br><br>💻 Computer Science student passionate about building real-world software and improving every day through consistent practice.<br><br>🚀 Currently Working On<br><br>* Full-Stack Attendance Management System using Django & PostgreSQL<br>* Strengthening Data Structures & Problem-Solving skills<br>* Building small projects consistently to improve development skills<br><br>## 🌱 Currently Learning<br><br>* Full-Stack Web Development (HTML, CSS, JavaScript, Django)<br>* Data Structures & Algorithms<br>* Japanese 🇯🇵<br><br>🤝 Looking to Collaborate On<br><br>* Beginner-friendly Open Source Projects<br>* Web Development Projects<br>* Unity Game Development Projects<br><br>🎯 Goals<br><br>* Become industry-ready as a Full-Stack Developer<br>* Contribute to meaningful open-source projects<br>* Build scalable and clean software systems<br>* Work internationally in the tech industry<br><br>💬 Ask Me About<br><br>* HTML & CSS Basics<br>* Beginner Web Development<br>* Building Projects as a Student<br><br>⚡ Fun Fact<br><br>I believe in “Learning by building every day.”<br>Coding + Fitness = Better discipline 💪<br>
+# 👋 Hey, I'm Vikram Gond!
 
+### 💻 Computer Science Student | Full-Stack Developer | Aspiring Data Analyst
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vkrm_0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/VikramGond) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Vikramgond) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/Vikramgond) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vikramgond22052@gmail.com) 
+I'm a Computer Science student passionate about building practical software, solving real-world problems, and continuously improving my technical skills.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Green Sock](https://img.shields.io/badge/green%20sock-88CE02?style=for-the-badge&logo=greensock&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=VikramGond&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=VikramGond&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=VikramGond&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I enjoy turning ideas into working products, exploring new technologies, and learning by building.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=VikramGond&theme=calm_pink&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 🎓 Pursuing **B.Sc. Computer Science** (Expected 2027)
+- 🚀 Founder of **NorthernCode** — Building websites and digital solutions for businesses.
+- 💻 Working on real-world web development projects and software systems.
+- 📊 Exploring Data Analytics, SQL, Python, Excel, and Power BI.
+- 🧠 Practicing Data Structures & Algorithms on LeetCode.
+- 🇯🇵 Learning Japanese and exploring international opportunities in technology.
 
 ---
-[![](https://komarev.com/ghpvc/?username=VikramGond&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 What I'm Currently Working On
+
+- Building and maintaining real-world websites for businesses and healthcare organizations.
+- Developing full-stack applications using modern web technologies.
+- Strengthening problem-solving skills through Data Structures & Algorithms.
+- Exploring data analytics and working with structured datasets.
+- Preparing for GitHub Foundations certification and improving my development workflow.
+
+## 🛠️ Tech Stack & Tools
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Frontend Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend & Databases**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Data Analytics**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description |
+|---|---|
+| [Shree Pathology Lab](https://www.shreepathologylab.in/) | Website for a diagnostic laboratory. |
+| [Ekdant Dental Clinic](https://ekdant-dental-clinic-dombivali.netlify.app/) | Website for a dental healthcare clinic. |
+| [Procare Medical](https://procare-medical-dadar.netlify.app/) | Medical and diagnostic centre website. |
+| [Shree Diagnostic Kalwa](https://shree-diagnostic-kalwa.netlify.app/) | Diagnostic centre website. |
+| [Laxmi Diagnostics](https://laxmidiagnostics.netlify.app/) | Website for a diagnostic centre. |
+
+---
+
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.vercel.app/api?username=VikramGond&theme=github_dark&hide_border=true&show_icons=true&include_all_commits=true)
+
+![](https://streak-stats.demolab.com/?user=VikramGond&theme=github-dark-blue&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=VikramGond&theme=github_dark&hide_border=true&layout=compact)
+
+---
+
+## 🏆 GitHub Achievements
+
+![](https://github-profile-trophy.vercel.app/?username=VikramGond&theme=onestar&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with developers, collaborating on meaningful projects, and exploring new opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/VikramGond)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/vkrm_0)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vkrm_01/)
+[![CodePen](https://img.shields.io/badge/CodePen-Explore-000000?style=for-the-badge&logo=codepen)](https://codepen.io/Vikramgond)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikramgond22052@gmail.com)
+
+---
+
+### 💡 My Philosophy
+
+> "Don't just learn technologies. Build things, solve problems, and create something meaningful."
+
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories.*
