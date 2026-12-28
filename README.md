@@ -79,11 +79,11 @@ I enjoy turning ideas into working products, exploring new technologies, and lea
 
 ## 🧩 LeetCode Journey
 
-<a href="https://leetcode.com/u/vkrm0/">
-  <img src="https://leetcard.jacoblin.cool/vkrm0?theme=dark&font=Baloo&ext=heatmap" alt="Vikram's LeetCode Stats" />
+<a href="https://leetcode.com/u/vkrm01/">
+  <img src="https://leetcard.jacoblin.cool/vkrm01?theme=dark&font=Baloo&ext=heatmap" alt="Vikram's LeetCode Stats" />
 </a>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-143%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vkrm0/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-143%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vkrm01/)
 
 ---
 
