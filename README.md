@@ -81,10 +81,10 @@ I enjoy turning ideas into working products, exploring new technologies, and lea
 
 I regularly practice Data Structures & Algorithms to strengthen my logical thinking and problem-solving abilities.
 
-- **LeetCode:** 143+ problems solved
+- **LeetCode:** 150+ problems solved
 - **GeeksforGeeks:** [View my coding profile](https://www.geeksforgeeks.org/profile/vkrm)
 
-<a href="https://leetcode.com/u/vkrm0/">
+<a href="https://leetcode.com/u/vkrm0">
   <img src="https://img.shields.io/badge/LeetCode-143%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 <a href="https://www.geeksforgeeks.org/profile/vkrm">
