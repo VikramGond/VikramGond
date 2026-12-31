@@ -84,10 +84,10 @@ I regularly practice Data Structures & Algorithms to strengthen my logical think
 - **LeetCode:** 150+ problems solved
 - **GeeksforGeeks:** [View my coding profile](https://www.geeksforgeeks.org/profile/vkrm)
 
-<a href="https://leetcode.com/u/vkrm0">
-  <img src="https://img.shields.io/badge/LeetCode-143%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<a href="https://leetcode.com/u/vkrm_01">
+  <img src="https://img.shields.io/badge/LeetCode-150%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
-<a href="https://www.geeksforgeeks.org/profile/vkrm">
+<a href="https://www.geeksforgeeks.org/profile/vkrm_01">
   <img src="https://img.shields.io/badge/GeeksforGeeks-My%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
 </a>
 
